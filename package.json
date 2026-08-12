@@ -1,0 +1,16 @@
+{
+  "name": "backend-universidad",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/servidor.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/servidor.js",
+    "dev": "tsc && node dist/servidor.js"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}
